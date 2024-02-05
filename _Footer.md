@@ -1,0 +1,1 @@
+[https://github.com/CodeAWS1/Powershell.wiki.git](git remote add origin git@github.com:CodeAWS1/Powershell.git git branch -M main git push -u origin main)
